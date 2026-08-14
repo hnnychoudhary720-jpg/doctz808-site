@@ -1,71 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DOCTZ808 | Official Site</title>
-  <link rel="stylesheet" href="style.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>808 LAB PRODUCTIONS — DOCTZ808</title>
+<meta name="description" content="808 Lab Productions — The Sound Hub of Kalka City. Beats, mixing, mastering and vocal production by DOCTZ808.">
+<style>
+:root{--lime:#b7ff00;--red:#e3261b;--bg:#050505;--panel:#0d0d0d;--line:#252525;--muted:#8d8d8d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f5f5f5;font-family:Inter,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.nav{position:fixed;z-index:50;inset:0 0 auto;height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(5,5,5,.78);backdrop-filter:blur(14px);border-bottom:1px solid #1d1d1d}.brand{display:flex;align-items:center;gap:10px;font-weight:950;letter-spacing:2px}.brand img{width:40px;height:40px;object-fit:cover;border-radius:50%;border:1px solid #333}.brand span{color:var(--lime)}.links{display:flex;gap:26px;font-size:11px;text-transform:uppercase;letter-spacing:1.4px}.links a:hover{color:var(--lime)}.menu{display:none;background:none;border:0;color:#fff;font-size:25px}
+.hero{min-height:100vh;display:grid;place-items:center;padding:120px 5% 70px;text-align:center;background:linear-gradient(rgba(0,0,0,.67),rgba(0,0,0,.88)),url("assets/logo.jpg") center/cover fixed;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;inset:0;background:radial-gradient(circle at center,transparent 0,rgba(0,0,0,.18) 45%,rgba(0,0,0,.72) 100%);pointer-events:none}.hero-content{position:relative;z-index:1}.eyebrow{color:var(--lime);font-size:11px;font-weight:900;letter-spacing:4px;text-transform:uppercase}.hero h1{font-size:clamp(54px,10vw,128px);line-height:.84;letter-spacing:-6px;margin:18px 0;font-weight:1000}.hero h1 span{color:var(--lime)}.hero p{max-width:720px;margin:0 auto 28px;color:#bbb;font-size:18px}.buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{padding:13px 21px;border:1px solid #444;text-transform:uppercase;letter-spacing:1px;font-size:11px;font-weight:900;border-radius:3px;display:inline-flex;align-items:center;justify-content:center}.btn.primary{background:var(--lime);border-color:var(--lime);color:#050505}.btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn:hover{transform:translateY(-2px)}
+section{max-width:1250px;margin:auto;padding:105px 5%}.head{margin-bottom:40px}.head small{color:var(--lime);letter-spacing:3px;font-size:11px;font-weight:900}.head h2{font-size:clamp(36px,5vw,64px);line-height:1;margin:8px 0}.head p{color:var(--muted);max-width:700px}.about{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}.about p{color:#999;margin:14px 0}.statement{font-size:clamp(31px,4.2vw,58px);font-weight:950;line-height:1}.statement span{color:var(--red)}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.card{background:var(--panel);border:1px solid var(--line);padding:26px;min-height:190px}.card b{color:var(--lime);font-size:11px}.card h3{margin:27px 0 8px}.card p{font-size:13px;color:#888}
+.beats{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.beat{background:var(--panel);border:1px solid var(--line);padding:20px}.beat-top{display:flex;justify-content:space-between;gap:15px;align-items:flex-start}.beat h3{margin:0;font-size:20px}.meta{font-size:10px;color:var(--lime);letter-spacing:1.5px;margin-top:5px}.player{width:100%;margin-top:18px;height:42px}.links{margin-top:12px;display:flex;gap:9px}.mini{border:1px solid #333;padding:8px 11px;font-size:10px;text-transform:uppercase}.mini:hover{border-color:var(--lime);color:var(--lime)}
+.gallery{display:grid;grid-template-columns:1.35fr 1fr;gap:16px}.gallery figure{margin:0;background:#0d0d0d;border:1px solid var(--line);overflow:hidden}.gallery figure:first-child{grid-row:span 2}.gallery img{width:100%;height:100%;min-height:230px;object-fit:cover;transition:.4s}.gallery figure:first-child img{min-height:480px}.gallery figure:hover img{transform:scale(1.03)}figcaption{padding:13px 15px;color:#999;font-size:11px;text-transform:uppercase;letter-spacing:1px}
+.connect{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.social{background:var(--panel);border:1px solid var(--line);padding:28px}.social h3{margin:0 0 6px}.social p{color:#888;font-size:13px;margin:0 0 18px}.contact{background:linear-gradient(120deg,#151515,#090909);border:1px solid #2a2a2a;padding:52px;display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font-size:clamp(34px,5vw,60px);line-height:.92;margin:10px 0}.contact h2 span{color:var(--lime)}.contact p{color:#888}
+footer{border-top:1px solid #202020;padding:28px 5%;display:flex;justify-content:space-between;gap:15px;color:#666;font-size:11px}.notice{margin-top:18px;color:#777;font-size:11px;border-left:2px solid var(--lime);padding:9px 12px;background:#0b0b0b}
+@media(max-width:850px){.links{display:none;position:absolute;top:72px;left:0;right:0;background:#070707;padding:22px 5%;flex-direction:column;gap:18px;border-bottom:1px solid #222}.links.open{display:flex}.menu{display:block}.about{grid-template-columns:1fr}.services{grid-template-columns:1fr 1fr}.beats{grid-template-columns:1fr}.connect{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.gallery figure:first-child{grid-row:auto}.contact{display:block;padding:35px}}
+@media(max-width:500px){.services{grid-template-columns:1fr}.hero h1{letter-spacing:-3px}.hero p{font-size:16px}footer{display:block}.footer-right{margin-top:8px}}
+</style>
 </head>
 <body>
-  <header>
-    <img src="public/logo.png" alt="DOCTZ808 Logo" class="logo" />
-    <h1>DOCTZ808</h1>
-    <p>Dark Underground | Producer | Kalka City</p>
-  </header>
+<nav class="nav">
+<a class="brand" href="#home"><img src="assets/logo.jpg" alt="808 Lab Productions logo"><span>808 LAB</span></a>
+<button class="menu" aria-label="Open menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+<div class="links" id="links"><a href="#about">About</a><a href="#services">Services</a><a href="#beats">Beats</a><a href="#studio">Studio</a><a href="#contact">Contact</a></div>
+</nav>
 
-  <main>
-    <!-- Beat Player -->
-    <section class="beat-player">
-      <h2>🔥 Featured Beat</h2>
-      <p><strong>Welcome to Hell 130</strong></p>
-      <audio controls>
-        <source src="public/beat.mp3" type="audio/mpeg" />
-        Your browser does not support the audio element.
-      </audio>
-      <br />
-      <a href="public/beat.mp3" download class="btn">⬇️ Download Beat</a>
-    </section>
+<section class="hero" id="home"><div class="hero-content">
+<div class="eyebrow">The Sound Hub of Kalka City</div>
+<h1>808 LAB<br><span>PRODUCTIONS</span></h1>
+<p>Professional beats, mixing, mastering and vocal production by <b>DOCTZ808</b>.</p>
+<div class="buttons"><a class="btn primary" href="#beats">Listen to Beats</a><a class="btn red" href="https://wa.me/917206262737?text=Hi%20808%20Lab%20Productions%2C%20I%20want%20to%20book%20a%20session." target="_blank">WhatsApp Booking</a></div>
+</div></section>
 
-    <!-- Payment Section -->
-    <section class="payment">
-      <h2>💰 Buy My Beats</h2>
-      <p>Scan the QR below to pay with Google Pay:</p>
-      <img src="public/upi_qr.png" alt="GPay QR" class="qr" />
-    </section>
+<section id="about"><div class="about"><div><div class="head"><small>01 / About</small><h2>Built for the underground.</h2></div>
+<p>808 Lab Productions is a modern music production brand based in Kalka City, focused on hard-hitting, clean and release-ready sound.</p>
+<p>From Trap and Drill to Hip-Hop, R&B, Punjabi, Pop and experimental production — the goal is simple: make the record hit.</p></div>
+<div class="statement">MAKE NOISE.<br><span>MAKE MUSIC.</span></div></div></section>
 
-    <!-- Contact Form -->
-    <section class="contact">
-      <h2>📩 Contact Me</h2>
-      <form id="contact-form">
-        <input type="text" name="from_name" placeholder="Your Name" required />
-        <input type="email" name="reply_to" placeholder="Your Email" required />
-        <textarea name="message" placeholder="Message" required></textarea>
-        <button type="submit">Send</button>
-      </form>
-      <p id="form-status"></p>
-    </section>
-  </main>
+<section id="services"><div class="head"><small>02 / Services</small><h2>Sound. Engineered.</h2><p>Production and post-production for artists who want a professional finish.</p></div>
+<div class="services">
+<div class="card"><b>01</b><h3>Beat Production</h3><p>Custom beats and artist-focused productions.</p></div>
+<div class="card"><b>02</b><h3>Mixing</h3><p>Clear vocals, punchy drums, controlled low end and width.</p></div>
+<div class="card"><b>03</b><h3>Mastering</h3><p>Streaming-ready masters for modern platforms.</p></div>
+<div class="card"><b>04</b><h3>Vocal Processing</h3><p>Tuning, cleanup, effects and vocal enhancement.</p></div>
+</div></section>
 
-  <footer>
-    <p>© 2025 DOCTZ808 | All Rights Reserved</p>
-  </footer>
+<section id="beats"><div class="head"><small>03 / Beat Store</small><h2>Press play.</h2><p>Listen to the latest DOCTZ808 beats. Contact the lab for licensing and custom production.</p></div>
+<div class="beats">
+<div class="beat"><div class="beat-top"><div><h3>CHICAGO FLOW</h3><div class="meta">170 BPM · E♭ MINOR</div></div><b class="lime">01</b></div><audio class="player" controls preload="metadata"><source src="beats/chicago-flow-ebmin-170.mp3" type="audio/mpeg"></audio><div class="links"><a class="mini" href="https://wa.me/917206262737?text=Hi%2C%20I%27m%20interested%20in%20licensing%20Chicago%20Flow." target="_blank">License</a></div></div>
+<div class="beat"><div class="beat-top"><div><h3>UP & DOWN</h3><div class="meta">155 BPM · F♯ MINOR</div></div><b class="lime">02</b></div><audio class="player" controls preload="metadata"><source src="beats/up-and-down-155-fsharp-min.mp3" type="audio/mpeg"></audio><div class="links"><a class="mini" href="https://wa.me/917206262737?text=Hi%2C%20I%27m%20interested%20in%20licensing%20Up%20%26%20Down." target="_blank">License</a></div></div>
+<div class="beat"><div class="beat-top"><div><h3>DRIP</h3><div class="meta">120 BPM · C♯ MINOR</div></div><b class="lime">03</b></div><audio class="player" controls preload="metadata"><source src="beats/drip-120-csharp-min.mp3" type="audio/mpeg"></audio><div class="links"><a class="mini" href="https://wa.me/917206262737?text=Hi%2C%20I%27m%20interested%20in%20licensing%20Drip." target="_blank">License</a></div></div>
+<div class="beat"><div class="beat-top"><div><h3>TRAP LIFE</h3><div class="meta">134 BPM · D♯ MINOR</div></div><b class="lime">04</b></div><audio class="player" controls preload="metadata"><source src="beats/trap-life-dsharp-min-134.mp3" type="audio/mpeg"></audio><div class="links"><a class="mini" href="https://wa.me/917206262737?text=Hi%2C%20I%27m%20interested%20in%20licensing%20Trap%20Life." target="_blank">License</a></div></div>
+</div></section>
 
-  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-  <script>
-    (function() {
-      emailjs.init("D_shEZGsIc3xVgPG5"); // your EmailJS public key
-    })();
+<section id="studio"><div class="head"><small>04 / Studio</small><h2>Inside 808 Lab.</h2><p>Real studio setup, real work, real sound.</p></div>
+<div class="gallery">
+<figure><img src="studio/studio-front.jpg" alt="808 Lab Productions studio setup"><figcaption>808 Lab — Production Room</figcaption></figure>
+<figure><img src="studio/studio-session.jpg" alt="808 Lab studio session"><figcaption>Production Session</figcaption></figure>
+<figure><img src="assets/logo.jpg" alt="DOCTZ808 logo"><figcaption>DOCTZ808 — Kalka City</figcaption></figure>
+</div></section>
 
-    document.getElementById("contact-form").addEventListener("submit", function(e) {
-      e.preventDefault();
-      emailjs.sendForm("service_x2e71g3", "template_14pr8nh", this)
-        .then(() => {
-          document.getElementById("form-status").innerText = "✅ Message sent!";
-          this.reset();
-        }, () => {
-          document.getElementById("form-status").innerText = "❌ Failed, try again.";
-        });
-    });
-  </script>
-</body>
-</html>
+<section><div class="head"><small>05 / Connect</small><h2>Every platform. One sound.</h2></div>
+<div class="connect">
+<div class="social"><h3>Instagram</h3><p>@doctz808</p><a class="btn" href="https://instagram.com/doctz808" target="_blank">Open Instagram</a></div>
+<div class="social"><h3>Spotify</h3><p>Listen to DOCTZ808 on Spotify.</p><a class="btn primary" href="https://open.spotify.com/artist/0mfZrwKRkTB3oZsy1DCww3?si=wVAXEic-T86fPzXfab4Zcg" target="_blank">Open Spotify</a></div>
+<div class="social"><h3>WhatsApp</h3><p>Bookings, beats, mixing & mastering.</p><a class="btn red" href="https://wa.me/917206262737?text=Hi%20808%20Lab%20Productions%2C%20I%20want%20to%20know%20about%20your%20services." target="_blank">Chat on WhatsApp</a></div>
+</div></section>
+
+<section id="contact"><div class="contact"><div><div class="eyebrow">06 / Contact</div><h2>Let's make<br><span>something hit.</span></h2><p>Beats · Mixing · Mastering · Vocal Processing</p></div>
+<div class="buttons"><a class="btn primary" href="https://wa.me/917206262737?text=Hi%20808%20Lab%20Productions%2C%20I%20want%20to%20work%20with%20you." target="_blank">WhatsApp +91 72062 62737</a><a class="btn" href="https://open.spotify.com/artist/0mfZrwKRkTB3oZsy1DCww3?si=wVAXEic-T86fPzXfab4Zcg" target="_blank">Spotify</a></div></div>
+<div class="notice">Custom domain: <b>808labproductions.com</b> — connect this domain in Netlify after uploading this final version.</div></section>
+
+<footer><div>© 2026 808 LAB PRODUCTIONS · DOCTZ808</div><div class="footer-right">The Sound Hub of Kalka City · 808LABPRODUCTIONS.COM</div></footer>
+<script>document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>document.getElementById('links').classList.remove('open')));</script>
+</body></html>
